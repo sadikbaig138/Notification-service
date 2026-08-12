@@ -2,7 +2,7 @@ package in.rent360.notificationservice.Notifictation;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
-//@ConfigurationProperties(prefix = "twilio")
+@ConfigurationProperties(prefix = "twilio")
 public class SmsAuthentication {
 	private String accountSid;
 	private String authToken;

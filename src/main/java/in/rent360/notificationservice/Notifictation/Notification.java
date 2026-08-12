@@ -15,6 +15,20 @@ public class Notification {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
 
+    private String message;
+
+    private String recipient;
+
+    private String subject;
+
+    private String content;
+
+    private LocalDateTime sentTime;
+
+    private NotificationType type;
+
+    private NotificationStatus status;
+    
     public Integer getId() {
 		return id;
 	}
@@ -79,17 +93,5 @@ public class Notification {
 		this.status = status;
 	}
 
-	private String message;
-
-    private String recipient;
-
-    private String subject;
-
-    private String content;
-
-    private LocalDateTime sentTime;
-
-    private NotificationType type;
-
-    private NotificationStatus status;
+	
 }

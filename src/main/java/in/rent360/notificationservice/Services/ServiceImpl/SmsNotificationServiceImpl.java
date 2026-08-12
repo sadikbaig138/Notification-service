@@ -22,12 +22,12 @@ public class SmsNotificationServiceImpl implements INotificationService{
 	@Override
 	public void sendNotification(Notification notification) throws Exception {
 		try {
-			/**
+
 			Twilio.init(this.smsAuth.getAccountSid(), this.smsAuth.getAuthToken());
 			Message message=Message.creator(new PhoneNumber(notification.getRecipient()), new PhoneNumber(this.smsAuth.getFromNumber()),notification.getMessage()).create();
 			if(message.getErrorCode()!=null) {
 				throw new Exception("SMS Failed:");
-			}*/
+			}
 		}catch (Exception e) {
 			// TODO: handle exception
 		}
