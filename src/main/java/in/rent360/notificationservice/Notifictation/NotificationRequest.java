@@ -1,7 +1,5 @@
 package in.rent360.notificationservice.Notifictation;
 
-import lombok.Data;
-
-record NotificationRequest(Notification notification) {
+public record NotificationRequest(String message,String recipient,String subject,String content) {
 
 }

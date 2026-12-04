@@ -10,6 +10,6 @@ public class NotificationException {
 
 	@ExceptionHandler(exception = Exception.class)
 	public ResponseEntity<String> handleNotificationException(Exception e){
-		return ResponseEntity.status(HttpStatus.METHOD_FAILURE).body(e.getMessage());
+		return ResponseEntity.status(HttpStatus.EXPECTATION_FAILED).body(e.getMessage());
 	}
 }
