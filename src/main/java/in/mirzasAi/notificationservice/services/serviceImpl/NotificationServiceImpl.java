@@ -1,13 +1,12 @@
-package in.rent360.notificationservice.Services.ServiceImpl;
+package in.mirzasAi.notificationservice.services.serviceImpl;
 
-import in.rent360.notificationservice.Notifictation.Notification;
-import in.rent360.notificationservice.Notifictation.NotificationRequest;
-import in.rent360.notificationservice.Notifictation.NotificationStatus;
-import in.rent360.notificationservice.Repository.NotificationRepository;
-import in.rent360.notificationservice.Services.INotificationService;
+import in.mirzasAi.notificationservice.model.Notification;
+import in.mirzasAi.notificationservice.dto.NotificationRequestDTO;
+import in.mirzasAi.notificationservice.model.NotificationStatus;
+import in.mirzasAi.notificationservice.repository.NotificationRepository;
+import in.mirzasAi.notificationservice.services.INotificationService;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-import org.springframework.resilience.annotation.Retryable;
 import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Service;
 import java.time.LocalDateTime;
@@ -29,7 +28,7 @@ public class NotificationServiceImpl  {
     }
 
     @Async
-    public CompletableFuture<Notification> sendMailNotification(NotificationRequest request){
+    public CompletableFuture<Notification> sendMailNotification(NotificationRequestDTO request){
         logger.info("start.......");
         Notification notification = new Notification();
         notification.setStatus(NotificationStatus.PROCESSING);

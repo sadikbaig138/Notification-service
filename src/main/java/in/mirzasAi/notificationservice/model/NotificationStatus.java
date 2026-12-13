@@ -1,4 +1,4 @@
-package in.rent360.notificationservice.Notifictation;
+package in.mirzasAi.notificationservice.model;
 
 public enum NotificationStatus {
     FAILED,SUCCESS,PROCESSING

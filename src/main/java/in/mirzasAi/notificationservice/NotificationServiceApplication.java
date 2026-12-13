@@ -1,4 +1,4 @@
-package in.rent360.notificationservice;
+package in.mirzasAi.notificationservice;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 

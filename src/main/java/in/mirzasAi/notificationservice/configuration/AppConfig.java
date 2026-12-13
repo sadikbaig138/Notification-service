@@ -1,4 +1,4 @@
-package in.rent360.notificationservice;
+package in.mirzasAi.notificationservice.configuration;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -18,7 +18,6 @@ public class AppConfig implements WebMvcConfigurer{
         resolver.setSuffix(".html"); // Template file extension
         resolver.setTemplateMode("HTML"); // Template Type
         resolver.setCharacterEncoding("UTF-8");
-
         return resolver;
     }
 

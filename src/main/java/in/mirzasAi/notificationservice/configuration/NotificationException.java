@@ -1,4 +1,4 @@
-package in.rent360.notificationservice;
+package in.mirzasAi.notificationservice.configuration;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

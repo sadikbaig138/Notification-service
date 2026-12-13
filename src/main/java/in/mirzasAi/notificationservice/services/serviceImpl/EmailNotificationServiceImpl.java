@@ -1,9 +1,8 @@
-package in.rent360.notificationservice.Services.ServiceImpl;
+package in.mirzasAi.notificationservice.services.serviceImpl;
 
-import in.rent360.notificationservice.NotificationException;
-import in.rent360.notificationservice.Notifictation.Notification;
-import in.rent360.notificationservice.Notifictation.NotificationType;
-import in.rent360.notificationservice.Services.INotificationService;
+import in.mirzasAi.notificationservice.model.Notification;
+import in.mirzasAi.notificationservice.model.NotificationType;
+import in.mirzasAi.notificationservice.services.INotificationService;
 import jakarta.mail.internet.MimeMessage;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;

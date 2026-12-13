@@ -1,4 +1,4 @@
-package in.rent360.notificationservice.Notifictation;
+package in.mirzasAi.notificationservice.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -6,6 +6,7 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import lombok.Data;
 import java.time.LocalDateTime;
+import java.util.UUID;
 
 @Data
 @Entity
@@ -22,6 +23,10 @@ public class Notification {
     private String subject;
 
     private String content;
+
+    private UUID userId;
+
+    private String email;
 
     private LocalDateTime sentTime;
 
